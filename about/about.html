@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haqqımızda - PROBIZ LEGAL HUB</title>
+  <meta name="description"
+    content="PROBIZ LEGAL HUB - Biznes və fərdlər üçün hərtərəfli hüquqi dəstək üzrə ixtisaslaşmış mütəxəssislər komandasıdır." />
+
+  <!-- Shared CSS Framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <link rel="icon" href="../images/PLHLogo.png" type="image/png" />
+  <link rel="stylesheet" href="../common/general.css" />
+  <!-- Page-Specific CSS -->
+  <link rel="stylesheet" href="about.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+  <div id="scroll-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <nav class="navbar navbar-expand-lg fixed-top plh-nav" aria-label="Əsas naviqasiya">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand d-flex align-items-center" href="../index/index.html"
+        aria-label="PROBIZ Legal Hub Əsas Səhifə">
+        <img src="../images/PLHLogo.png" alt="PROBIZ Legal Hub Loqosu" class="nav-logo">
+        <div class="brand-divider mx-3"></div>
+        <div class="brand-text">
+          <span class="d-block brand-title">PROBIZ LEGAL HUB</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#plhNavbar"
+        aria-controls="plhNavbar" aria-expanded="false" aria-label="Naviqasiyanı aç/bağla">
+        <i class="bi bi-list text-accent fs-1"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="plhNavbar">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="about.html">Haqqımızda</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="practiceDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Xidmətlərimiz <i class="bi bi-chevron-down dropdown-indicator"></i>
+            </a>
+            <ul class="dropdown-menu shadow-lg p-3 dropdown-menu-dark border-white-10"
+              aria-labelledby="practiceDropdown" style="width: 580px;">
+              <div class="row g-2 m-0 w-100">
+                <div class="col-md-6 px-1">
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Müqavilə hüququ"
+                      data-desc="Şirkətin təsərrufat fəliyyətinin tənzimlənməsi ilə əlaqədar olan alqı-satqı, icarə, xidmət, podrat və d. müqavilələrin tərtibi, hüquqi təhlili. Müqavilələrin (icarə, kirayə, xidmət, alqı-satqı, xidmət) hüquqi analizinin və risk qiymətləndirilməsinin həyata keçirilməsi"
+                      data-icon="bi-file-earmark-text"><i class="bi bi-file-earmark-text fs-5 text-accent me-3"></i>
+                      <span class="text-wrap text-white">Müqavilə hüququ</span> <span
+                        class="badge bg-accent text-dark ms-2 mt-1" style="font-size:0.6rem;">Favori</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Korporativ Hüquq"
+                      data-desc="Şirkətin (MMC,QSC,ASC və.d) yaradılması, təşkilatı hüquqi formasına, idarə etməsinə və d. məsələlərə dair məsləhətlərin verilməsi, səhmlərin yerləşdirilməsi, səhmlərə xidmətin təşkili və buraxılmasına dair xidmətlərin, şirkətin ləğvi prosesinin həyata keçirilməsi, reyestr məlumatlarında dəyişikliyin dövlət qeydiyyatı"
+                      data-icon="bi-building"><i class="bi bi-building fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">Korporativ Hüquq</span> <span
+                        class="badge bg-accent text-dark ms-2 mt-1" style="font-size:0.6rem;">Favori</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Debitor Borcların qaytarılması"
+                      data-desc="Şirkətin, fərdi sahibkarların, fiziki şəxslərin borclarının qaytarılması üzrə məhkəməyə qədər pretenziya qaydasında tələb olunan prosedurların həyata keçirilməsi, məhkəmələrdə təmsilçilik və müdafiə, həmçinin məhkəmə qərarlarının icra mərhələsində dəstək"
+                      data-icon="bi-cash-coin"><i class="bi bi-cash-coin fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white lh-sm">Debitor Borcların qaytarılması</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Biznes hüququ və müdafiə"
+                      data-desc="Biznes proseslərinin hüquqi tənzimlənməsi, biznes proseslərinin hüquqi risklərdən və məhkəmə çəkişmələrindən qorunması"
+                      data-icon="bi-shield-check"><i class="bi bi-shield-check fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white lh-sm">Biznes hüququ və müdafiə</span> <span
+                        class="badge bg-accent text-dark ms-2 mt-1" style="font-size:0.6rem;">Favori</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal"
+                      data-title="Əqli Mülkiyyət və İnnovasiya aktivləri"
+                      data-desc="Patent və Əmtəə Nişanlarının Ekspertizası Mərkəzi tərəfindən müraciəti edilmiş əmtəə nişanının ekspertizası, patent, əmtəə nişanları və müəlliflik hüquqlarının qorunması üçün müvafiq sənədləşmənin aparılması,əmtəə nişanı üzrə ödənişin həyata keçirilməsi və şəhadətnamənin alınması, əmtəə nişanlarının mövcudluğu üzrə axtarış, əmtəə nişanlarının, patentlərin qeydiyyatı, qeydiyyatdan şikayət verilməsi, əqli mükiyyət üzrə mübahisələrin həlli."
+                      data-icon="bi-lightbulb"><i class="bi bi-lightbulb fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white lh-sm">Əqli Mülkiyyət və İnnovasiya</span> <span
+                        class="badge bg-accent text-dark ms-2 mt-1" style="font-size:0.6rem;">Favori</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Əmək hüququ"
+                      data-desc="İşçi ilə İşəgötürən arasında baş verən əmək mübahisələri üzrə hüquqi yardım, əmək müqavilələrinin, daxili siyasətlər (korporativ davranış qaydaları və s.) kimi hüquqi sənədlərin hazırlanması və təhlili,maddi məsuliyyət müqavilələri, məxfiliyin qorunması üzrə müqavilələrin tərtibi, ödəniş cədvəli sisteminin yaradılması,kadr (HR) siyasəti prosedurlarının hazırlanması"
+                      data-icon="bi-person-workspace"><i class="bi bi-person-workspace fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">Əmək hüququ</span></a></li>
+                </div>
+                <div class="col-md-6 px-1">
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Vəkil Xidməti"
+                      data-desc="Hüququn müxtəlif sahələri üzrə ixtisaslaşması olan peşəkar vəkilllər təfindən idarə müəssisə və təşkilatlarda, dövlət və qeyri dövlət orqanlarında, publik hüquqi şəxslərdə, məhkəmələrdə təmsilçilik, hüquqların müdafiəsinin həyata keçirilməsi"
+                      data-icon="bi-person-badge"><i class="bi bi-person-badge fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">Vəkil Xidməti</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Ailə hüququ"
+                      data-desc="Ailə hüquq münasibətlərindən irəli gələn mübahisələr, mediasiya prosesinin tənzimlənməsi,mənzilə qeydiyyat, qeydiyyatdan çıxarma, əmlak bölgüsü, uşaqların hüquqi rejimi, alimentin müəyyən edilməsi və indeksasiyası"
+                      data-icon="bi-people"><i class="bi bi-people fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">Ailə hüququ</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Cinayət hüququ"
+                      data-desc="Şirkətin təsərrufat fəaliyyəti ilə əlaqədar üzləşdiyi bütün növ cinayət tərkibli qanunsuz hərəkətlərin hüquqi sənədləşdirilməsi, müvafiq orqanlara müraciət edilməsi, istintaq zamanı və məhkəmədə hüquqi müşayiət"
+                      data-icon="bi-bank"><i class="bi bi-bank fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">Cinayət hüququ</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="İnzibati Hüquq"
+                      data-desc="Dövlət orqanlarının, eləcə də qeyri-dövlət qurumlarının qərarlarının ləğvi, arzuladığınız inzibati aktların qəbul olunmasından imtina olunduqda və qanunla müəyyən olunmuş digər hallarda inzibati məhkəmələrə müraciət edilməsi. İnzibati tənbeh tətbiq etmə ilə əlaqədar qərarlardan məhkəməyə şikayət edilməsi"
+                      data-icon="bi-journal-check"><i class="bi bi-journal-check fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white">İnzibati Hüquq</span></a></li>
+                  <li><a class="dropdown-item py-2 d-flex align-items-center rounded hover-opacity-100" href="#"
+                      data-bs-toggle="modal" data-bs-target="#serviceModal" data-title="Daşınar və Daşınmaz əmlak"
+                      data-desc="Bakıda və regionlarda alqı-satqı,daşınmaz əmlaka dair hüquqmüəyyənedici sənədlərin qanuniliyinə dair ekspertiza, əmlak mübahisələri üzrə hüquqi yardım"
+                      data-icon="bi-house"><i class="bi bi-house fs-5 text-accent me-3"></i> <span
+                        class="text-wrap text-white lh-sm">Daşınar və Daşınmaz əmlak</span></a></li>
+                </div>
+              </div>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="../team/team.html">Komandamız</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index/index.html#clients">Müştərilərimiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#global-footer">Əlaqə</a></li>
+        </ul>
+
+        <div class="nav-utilities d-flex align-items-center ms-xl-4 gap-3 mt-3 mt-xl-0">
+          <div class="dropdown">
+            <a href="#" class="text-white text-decoration-none dropdown-toggle" data-bs-toggle="dropdown"
+              aria-label="Dili Dəyişin"><i class="bi bi-globe2 small"></i> AZ</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">English</a></li>
+              <li><a class="dropdown-item active" href="about.html">Azerbaijani</a></li>
+              <li><a class="dropdown-item" href="#">Russian</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-grow-1">
+    <!-- Hero Section -->
+    <header class="about-hero position-relative overflow-hidden d-flex align-items-center justify-content-center">
+      <div class="about-hero-bg position-absolute w-100 h-100"></div>
+      <div class="container position-relative z-2 text-center mt-5 pt-5">
+        <h1 class="display-2 fw-bold text-white mb-3">Haqqımızda</h1>
+        <div
+          class="d-inline-flex align-items-center bg-white-10 rounded-pill px-4 py-2 border border-white-20 backdrop-blur">
+          <span class="text-accent me-2"><i class="bi bi-buildings"></i></span>
+          <span class="text-white-50 text-caps small fw-medium text-uppercase">Sizin Etibarlı Hüquqi Tərəfdaşınız</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section-padding bg-white position-relative">
+      <div class="container">
+
+        <div class="row gx-5 align-items-center pt-4">
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <h6 class="text-accent text-caps mb-3">Missiyamız</h6>
+            <h2 class="display-4 text-dark mb-4 fw-bold">Biz Kimik?</h2>
+
+            <p class="lead text-dark fw-medium lh-base mb-4 fs-4">
+              <span class="text-accent fw-bold fs-3">“PROBİZ LEGAL HUB” MMC</span> hüquq şirkəti biznes və fərdlər üçün
+              hərtərəfli hüquqi dəstək üzrə ixtisaslaşmış mütəxəssislər komandasıdır.
+            </p>
+            <p class="text-secondary mb-5 lh-lg" style="font-size: 1.15rem;">
+              İllərin təcrübəsinə əsaslanan komandamızla ən mürəkkəb hüquqi mübahisələrdə müştərilərimizin maraqlarını
+              müdafiə edərək, çox işi uğurla başa çatdırmışıq.
+            </p>
+
+            <div class="row g-4 mt-2">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3 p-3 bg-light rounded-3 shadow-sm hover-lift-subtle">
+                  <div class="icon-square bg-accent text-white flex-shrink-0">
+                    <i class="bi bi-shield-check fs-4"></i>
+                  </div>
+                  <div>
+                    <h5 class="mb-0 fw-bold">Etibarlılıq</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-3 p-3 bg-light rounded-3 shadow-sm hover-lift-subtle">
+                  <div class="icon-square bg-dark text-white flex-shrink-0">
+                    <i class="bi bi-eye fs-4"></i>
+                  </div>
+                  <div>
+                    <h5 class="mb-0 fw-bold">Şəffaflıq</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-lg-6 ps-lg-5">
+            <div class="position-relative">
+              <!-- Decorative elements -->
+              <div class="bg-shape-1 position-absolute top-0 end-0 translate-middle-y"></div>
+
+              <!-- Core Graphic/Card -->
+              <div class="p-5 rounded-4 shadow-lg border-start border-4 border-accent position-relative z-1 value-card"
+                style="background-color: var(--plh-base-10);">
+
+                <div class="quote-icon position-absolute top-0 start-0 translate-middle">
+                  <i class="bi bi-quote text-accent shadow-sm bg-white rounded-circle p-2" style="font-size: 2rem;"></i>
+                </div>
+
+                <h3 class="mb-4 text-dark fw-bold border-bottom pb-3">Dəyərlərimiz</h3>
+                <p class="mb-4 fst-italic text-dark fs-5 lh-lg fw-medium">
+                  "Ən vacib dəyərimiz nüfuzumuzdur. Biz sadəcə məsləhət vermirik; effektiv həllər tapırıq, riskləri
+                  minimuma endiririk və nəticələrə görə məsuliyyət daşıyırıq."
+                </p>
+
+                <div class="mt-4 pt-4 border-top border-dark-10">
+                  <p class="mb-0 fw-light lh-lg">
+                    <strong class="text-dark d-block fs-5 mb-2">“PROBİZ LEGAL HUB” MMC</strong>
+                    <span class="text-secondary">gələcək fəaliyyətində etibarlılıq, şəffaflıq və müştəri məmnuniyyətini
+                      əsas dəyər kimi qəbul edir.</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="bg-shape-2 position-absolute bottom-0 start-0 translate-middle-y z-0"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="plh-footer" id="global-footer">
+    <div class="container">
+      <div class="row align-items-center mb-5 pb-5 border-bottom border-white-10">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h3 class="fw-bold mb-3 text-white">Baş Ofis</h3>
+          <div class="map-container shadow-lg mb-3">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3038.0061848378305!2d49.85997037601059!3d40.40871377144082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDDCsDI0JzMxLjQiTiA0OcKwNTEnNDUuMiJF!5e0!3m2!1sen!2saz!4v1769815983505!5m2!1sen!2saz"
+              width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="PROBIZ Baş Ofis Xəritəsi"></iframe>
+          </div>
+        </div>
+        <div class="col-lg-5 offset-lg-1">
+          <h3 class="fw-bold mb-4">Rəqiblərdən Öndə Olun.</h3>
+          <p class="mb-4 opacity-75">Bakıdakı strateji məsləhətçilərimizlə birbaşa əlaqə saxlayın.</p>
+          <div class="d-flex gap-3">
+            <a href="https://maps.app.goo.gl/VrWC3ix7U2DnrvJi9" class="btn btn-outline-white"><i
+                class="bi bi-geo-alt-fill me-2"></i> Yol Təlimatı</a>
+            <a href="tel:+994553280818" class="btn btn-accent"><i class="bi bi-telephone-fill me-2"></i> Zəng Edin</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-5 mb-5 h-100">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center mb-4">
+            <img src="../images/PLHLogo.png" alt="PROBIZ Loqosu" width="100" class="me-3" loading="lazy">
+            <span class="brand-footer-text">PROBIZ LEGAL HUB</span>
+          </div>
+          <p class="opacity-75">Bakıdakı etibarlı hüquq tərəfdaşınız. Biz Azərbaycanın gələcəyini formalaşdıran
+            insanları və biznesləri müdafiə edirik.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="text-accent text-caps mb-3 small">Şirkət</h6>
+          <ul class="list-unstyled text-white opacity-75">
+            <li class="mb-2"><a href="about.html" class="text-white text-decoration-none footer-link">Haqqımızda</a>
+            </li>
+            <li class="mb-2"><a href="../team/team.html"
+                class="text-white text-decoration-none footer-link">Komandamız</a></li>
+            <li class="mb-2"><a href="#" class="text-white text-decoration-none footer-link">Karyera</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="text-accent text-caps mb-3 small">Xidmətlər</h6>
+          <ul class="list-unstyled text-white opacity-75">
+            <li class="mb-2"><a href="#" class="text-white text-decoration-none footer-link">Korporativ Müdafiə</a>
+            </li>
+            <li class="mb-2"><a href="#" class="text-white text-decoration-none footer-link">Əqli Mülkiyyət</a></li>
+            <li class="mb-2"><a href="#" class="text-white text-decoration-none footer-link">Əmlak Hüququ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="text-accent text-caps mb-3 small">Bülletenə Abunə Olun</h6>
+          <p class="opacity-75 small mb-3">Ən son hüquq xəbərləri və strategiyaları əldə edin.</p>
+          <form class="position-relative">
+            <input type="email" class="form-control bg-transparent border-white-20 text-white rounded-pill px-4 py-2"
+              placeholder="E-poçt ünvanınız" aria-label="E-poçt ünvanınız">
+            <button class="btn btn-accent position-absolute top-0 end-0 rounded-pill h-100 px-4"
+              type="submit">Abunə</button>
+          </form>
+        </div>
+      </div>
+
+      <div
+        class="border-top border-white-10 pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-0 opacity-50 small">&copy; 2026 PROBIZ LEGAL HUB MMC. Bütün hüquqlar qorunur.</p>
+        <div class="d-flex gap-3 mt-3 mt-md-0">
+          <a href="#" class="text-white opacity-50 hover-opacity-100"><i class="bi bi-linkedin fs-5"></i></a>
+          <a href="#" class="text-white opacity-50 hover-opacity-100"><i class="bi bi-twitter-x fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Service Details Modal -->
+  <div class="modal fade" id="serviceModal" tabindex="-1" aria-labelledby="serviceModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content text-white"
+        style="background: rgba(15, 20, 25, 0.95); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);">
+        <div class="modal-header border-bottom border-white-10 p-4">
+          <h4 class="modal-title d-flex align-items-center gap-3" id="serviceModalLabel">
+            <div class="icon-square bg-accent text-white"
+              style="width: 48px; height: 48px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; background-color: var(--color-accent, #0dcaf0) !important;">
+              <i id="serviceModalIcon" class="bi bi-file-earmark-text fs-4 text-white"
+                style="color: #ffffff !important; font-size: 1.5rem !important;"></i>
+            </div>
+            <span id="serviceModalTitle" class="fw-bold tracking-tight text-white"
+              style="color: #ffffff !important;">Xidmət Adı</span>
+          </h4>
+          <button type="button" class="btn-close btn-close-white opacity-75" data-bs-dismiss="modal"
+            aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 p-md-5">
+          <p id="serviceModalDesc" class="lead text-white-75 lh-lg mb-0"
+            style="font-size: 1.05rem; font-weight: 300; letter-spacing: 0.2px; color: rgba(255,255,255,0.75) !important;">
+            Xidmət haqqında məlumat...</p>
+        </div>
+        <div class="modal-footer border-top border-white-10 p-4 d-flex justify-content-between align-items-center">
+          <span class="small text-white-50"><i class="bi bi-shield-check text-accent me-1"></i> PROBIZ LEGAL HUB</span>
+          <a href="#global-footer" class="btn btn-accent px-4 py-2 rounded-pill hover-lift shadow-sm text-dark"
+            data-bs-dismiss="modal">İndi müraciət edin <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var serviceModal = document.getElementById('serviceModal');
+      if (serviceModal) {
+        serviceModal.addEventListener('show.bs.modal', function (event) {
+          var button = event.relatedTarget;
+          var title = button.getAttribute('data-title');
+          var desc = button.getAttribute('data-desc');
+          var icon = button.getAttribute('data-icon');
+
+          var titleEl = serviceModal.querySelector('#serviceModalTitle');
+          titleEl.textContent = title;
+          titleEl.style.setProperty('color', '#ffffff', 'important');
+
+          var descEl = serviceModal.querySelector('#serviceModalDesc');
+          descEl.textContent = desc;
+          descEl.style.setProperty('color', 'rgba(255,255,255,0.75)', 'important');
+
+          var iconEl = serviceModal.querySelector('#serviceModalIcon');
+          iconEl.className = 'bi ' + icon + ' fs-4 text-white';
+          iconEl.style.setProperty('color', '#ffffff', 'important');
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

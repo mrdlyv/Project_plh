@@ -1,0 +1,882 @@
+/* =============================================================================
+   INDEX PAGE - UNIQUE CSS (index.css)
+   Page-specific styles only. Shared styles are in ../common/general.css
+   ============================================================================= */
+
+/* =============================================================================
+   1. HERO SECTION
+   ============================================================================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 100px;
+  background: transparent;
+  color: white;
+}
+.hero h1 {
+  color: white;
+}
+
+/* Hero Slide Backgrounds */
+.class-to-animate-hero {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(13, 59, 76, 0.75) 0%,
+      rgba(6, 30, 40, 0.75) 100%
+    ),
+    url("../images/Carusel1.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.slide-2-bg {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(13, 59, 76, 0.75) 0%,
+      rgba(6, 30, 40, 0.75) 100%
+    ),
+    url("../images/Carusel2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.slide-3-bg {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(13, 59, 76, 0.75) 0%,
+      rgba(6, 30, 40, 0.75) 100%
+    ),
+    url("../images/Carules3Test.png");
+  background-size: cover;
+  background-position: center top;
+}
+
+/* =============================================================================
+   2. BENTO GRID
+   ============================================================================= */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: clamp(12px, 1vw + 8px, 20px);
+}
+.bento-item {
+  position: relative;
+  padding: clamp(20px, 1.5vw + 12px, 30px);
+  border-radius: var(--plh-radius-lg);
+  background: white;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+@media (hover: hover) {
+  .bento-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: var(--plh-accent);
+  }
+}
+
+/* Asymmetric bento layout for desktop (Option A) */
+@media (min-width: 768px) {
+  .bento-grid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .bento-span-4 {
+    grid-column: span 4;
+  }
+  .bento-span-8 {
+    grid-column: span 8;
+  }
+  .bento-span-6 {
+    grid-column: span 6;
+  }
+}
+
+/* Dark Bento Theme */
+.bento-dark {
+  background: var(--plh-base) !important;
+  color: var(--plh-white) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.bento-dark p {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+.bento-dark h3,
+.bento-dark h4 {
+  color: var(--plh-white) !important;
+}
+
+/* =============================================================================
+   3. ATTORNEY CARDS
+   ============================================================================= */
+.card-attorney {
+  cursor: pointer;
+}
+
+.attorney-img-wrap {
+  overflow: hidden;
+  border-radius: var(--plh-radius-lg);
+  aspect-ratio: 4/5;
+  margin-bottom: 1rem;
+}
+.attorney-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 1, 0.2, 1);
+  filter: grayscale(100%);
+  display: block;
+}
+@media (hover: hover) {
+  .card-attorney:hover .attorney-img-wrap img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+  }
+}
+
+/* =============================================================================
+   4. PROTOCOL SECTION (PINNED CARDS)
+   ============================================================================= */
+.protocol-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+  opacity: 0.6;
+}
+.protocol-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(9, 44, 58, 0.95),
+    rgba(9, 44, 58, 0.1)
+  );
+  transition: 0.4s;
+  z-index: 1;
+}
+.protocol-content {
+  position: relative;
+  z-index: 2;
+}
+
+.protocol-pin-container {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.protocol-stack-card {
+  border-radius: var(--plh-radius-lg);
+  overflow: hidden;
+  background-color: var(--plh-base);
+  transform-origin: center bottom;
+  transition: box-shadow 0.3s;
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.15);
+}
+@media (hover: hover) {
+  .protocol-stack-card:hover {
+    box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* =============================================================================
+   5. MARQUEE / REVIEWS
+   ============================================================================= */
+.marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  /* Premium Fade Effect */
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.marquee-track-right {
+  display: flex;
+  padding: 20px 0;
+  width: auto; /* Allow track to be naturally sized, or strictly 100% */
+  min-width: 100%;
+  will-change: transform; 
+  animation: scroll-right 40s linear infinite; /* Faster for Desktop (User requested) */
+}
+
+@media (max-width: 768px) {
+  .marquee-track-right {
+    animation-duration: 40s !important; /* Slower for Mobile (User requested) */
+  }
+}
+
+/* Pause on Hover */
+.marquee-track-right:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Fallback to -25% if JS fails, but JS will override this with pixel value */
+    transform: translateX(var(--marquee-end, -25%));
+  }
+}
+
+.review-glass-card {
+  flex-shrink: 0; /* CRITICAL: Prevent cards from squashing */
+  min-width: 220px; /* Thinner for mobile */
+  max-width: 350px; /* User requested ideal size */
+  background: #ffffff;
+  border: 1px solid #eef2f3;
+  padding: 20px; /* Cleaned up padding */
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(13, 59, 76, 0.05);
+  border-radius: 4px;
+  transition: 0.3s;
+  margin-right: 30px; /* Added margin for smooth loop calculation */
+}
+@media (hover: hover) {
+  .review-glass-card:hover {
+    border-color: var(--plh-accent);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(13, 59, 76, 0.1);
+  }
+}
+.review-quote {
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--plh-text-dark);
+  margin-bottom: 25px;
+}
+.author-role {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--plh-accent);
+  font-weight: 600;
+}
+
+/* =============================================================================
+   7. INDEX-SPECIFIC RESPONSIVE STYLES
+   ============================================================================= */
+@media (max-width: 767px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .bento-item {
+    min-height: auto;
+  }
+
+  .protocol-pin-container {
+    height: 100vh !important;
+    position: relative;
+    overflow: visible;
+    background-color: var(--plh-white);
+  }
+
+  .protocol-header-content {
+    position: relative !important;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 !important;
+    padding: 0 1rem;
+    z-index: 10;
+    text-align: center;
+  }
+
+  .protocol-header-content h2 {
+    font-size: 1.8rem;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .protocol-header-content h6 {
+    margin-bottom: 0.5rem;
+    font-size: 0.7rem;
+  }
+  .protocol-header-content p,
+  .protocol-header-content .d-flex {
+    display: none !important;
+  }
+
+  #card-stack-wrapper {
+    position: absolute !important;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    display: block !important;
+    z-index: 5;
+  }
+
+  .protocol-stack-card {
+    position: absolute !important;
+    left: 5% !important;
+    top: 0 !important;
+    width: 90% !important;
+    height: 60vh !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    transform: translateY(110%);
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15) !important;
+  }
+
+  .protocol-content {
+    padding: 1.25rem !important;
+  }
+  .protocol-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+  }
+  .step-num-large {
+    font-size: 4rem;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    opacity: 0.15;
+  }
+  .protocol-content p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    display: block;
+  }
+  .protocol-content i {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .marquee-content {
+    gap: 2rem;
+  }
+
+  .marquee-track-right {
+    animation-duration: 5.5s;
+  }
+}
+
+/* Very Small Mobile Specific */
+@media (max-width: 374px) {
+  /* Full Width Buttons for easier touch */
+  .slide-btns .btn {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  /* Tighter Content Padding */
+  .bento-item,
+  .protocol-content {
+    padding: 20px !important;
+  }
+}
+
+/* =============================================================================
+   8. PREMIUM BENTO STYLES (OPTION A: EXECUTIVE & GUARDIAN)
+   ============================================================================= */
+
+/* Common Premium Bento Styles */
+.bento-business,
+.bento-personal,
+.bento-light {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+@media (hover: hover) {
+  .bento-business:hover,
+  .bento-personal:hover,
+  .bento-light:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(13, 59, 76, 0.25);
+  }
+
+  /* Specific Shadow for Light Cards */
+  .bento-light:hover {
+    box-shadow: 0 20px 40px rgba(13, 59, 76, 0.08);
+    border-color: var(--plh-accent);
+  }
+}
+
+.bento-content {
+  transition: transform 0.5s ease;
+}
+
+@media (hover: hover) {
+  .bento-business:hover .bento-content,
+  .bento-personal:hover .bento-content,
+  .bento-light:hover .bento-content {
+    transform: translateY(-5px); /* Move content up on hover */
+  }
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+  background: rgba(41, 169, 189, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(41, 169, 189, 0.05);
+  transition: all 0.4s ease;
+}
+
+@media (hover: hover) {
+  .bento-business:hover .icon-box,
+  .bento-personal:hover .icon-box {
+    background: rgba(41, 169, 189, 0.2);
+    box-shadow: 0 0 20px rgba(41, 169, 189, 0.2);
+    border-color: rgba(41, 169, 189, 0.3);
+  }
+}
+
+/* --- Card 1 & 2: The Deep Atmosphere (Business & Personal) --- */
+.bento-business,
+.bento-personal {
+  background: radial-gradient(circle at top right, #133b4b 0%, #092c3a 100%);
+  position: relative;
+  box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.3); /* Inner depth */
+}
+
+/* Specific styling for Personal card to differentiate slightly (optional) or keep identical */
+.bento-personal {
+  /* Identical base, but we can shift gradient if needed. For now, matching exactly as requested. */
+  background: radial-gradient(
+    circle at top left,
+    #133b4b 0%,
+    #092c3a 100%
+  ); /* Light source from left for variety */
+}
+
+.bento-grid-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Replaced Grid with Noise Texture for "Deep Atmosphere" look */
+  background-size: cover;
+  opacity: 0.4;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+  mix-blend-mode: overlay;
+}
+
+@media (hover: hover) {
+  .bento-business:hover .bento-grid-overlay,
+  .bento-personal:hover .bento-grid-overlay {
+    opacity: 0.6;
+  }
+}
+
+.bento-glow {
+  position: absolute;
+  bottom: -50px;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background: linear-gradient(to top, rgba(41, 169, 189, 0.15), transparent);
+  opacity: 0.5;
+  transition: all 0.6s ease;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .bento-business:hover .bento-glow,
+  .bento-personal:hover .bento-glow {
+    opacity: 0.8;
+    height: 200px;
+  }
+}
+
+.bento-link i {
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+@media (hover: hover) {
+  .bento-business:hover .bento-link i {
+    transform: translateX(5px);
+  }
+}
+
+/* Button outline white override for the personal card */
+.bento-personal .btn-outline-white {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.85rem;
+  padding: 10px 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (hover: hover) {
+  .bento-personal .btn-outline-white:hover {
+    background: white;
+    color: var(--plh-base);
+    border-color: white;
+  }
+}
+
+/* --- White Items: The Porcelain Look --- */
+.bento-light {
+  background: linear-gradient(145deg, #ffffff 0%, #f4f6f7 100%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.5s ease;
+}
+
+/* --- White Items: The Porcelain Look with Icon Box --- */
+.bento-light {
+  background: linear-gradient(145deg, #ffffff 0%, #f4f6f7 100%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.5s ease;
+}
+
+@media (hover: hover) {
+  .bento-light:hover {
+    /* Subtle background shift on hover */
+    background: linear-gradient(145deg, #ffffff 0%, #e8ecef 100%) !important;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+    border-color: var(--plh-accent);
+  }
+}
+
+.bento-light .bento-icon-box {
+  width: 60px;
+  height: 60px;
+  background: rgba(41, 169, 189, 0.1); /* Light tint of accent color */
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.bento-light .bento-icon-box i {
+  font-size: 1.75rem;
+  color: var(--plh-accent);
+  transition: color 0.3s ease;
+}
+
+@media (hover: hover) {
+  .bento-light:hover .bento-icon-box {
+    background: var(--plh-accent);
+  }
+
+  .bento-light:hover .bento-icon-box i {
+    color: white;
+  }
+}
+
+.bento-light h4 {
+  transition: color 0.3s ease;
+  color: var(--plh-base);
+}
+
+/* =============================================================================
+   9. ECOSYSTEM SECTION CARDS
+   ============================================================================= */
+.eco-card {
+  position: relative;
+  border-radius: var(--plh-radius-lg);
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  height: 100%;
+}
+
+.eco-card-inner {
+  position: relative;
+  z-index: 2;
+  padding: clamp(28px, 2vw + 18px, 40px);
+}
+
+/* Legal Card */
+.eco-card-legal {
+  background: radial-gradient(circle at top right, #133b4b 0%, #092c3a 100%);
+  border: 1px solid rgba(41, 169, 189, 0.15);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.2);
+}
+
+/* Accounting Card */
+.eco-card-accounting {
+  background: radial-gradient(circle at top left, #0f331f 0%, #061a10 100%);
+  border: 1px solid rgba(52, 186, 97, 0.15);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.2);
+}
+
+@media (hover: hover) {
+  .eco-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+  }
+
+  .eco-card-legal:hover {
+    border-color: rgba(41, 169, 189, 0.4);
+  }
+
+  .eco-card-accounting:hover {
+    border-color: rgba(52, 186, 97, 0.4);
+  }
+}
+
+/* Icon */
+.eco-card-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(41, 169, 189, 0.12);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.eco-card-icon i {
+  font-size: 1.6rem;
+  color: var(--plh-accent);
+}
+
+.eco-icon-accounting {
+  background: rgba(52, 186, 97, 0.12) !important;
+}
+
+.eco-icon-accounting i {
+  color: #34ba61 !important;
+}
+
+@media (hover: hover) {
+  .eco-card-legal:hover .eco-card-icon {
+    background: rgba(41, 169, 189, 0.25);
+    box-shadow: 0 0 25px rgba(41, 169, 189, 0.2);
+  }
+
+  .eco-card-accounting:hover .eco-icon-accounting {
+    background: rgba(52, 186, 97, 0.25);
+    box-shadow: 0 0 25px rgba(52, 186, 97, 0.2);
+  }
+}
+
+/* Title */
+.eco-card-title {
+  color: var(--plh-white) !important;
+  font-size: clamp(1.3rem, 0.8vw + 1rem, 1.75rem);
+  margin-bottom: 0.75rem;
+}
+
+/* Description */
+.eco-card-desc {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+/* Tags */
+.eco-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.75rem;
+}
+
+.eco-tag {
+  font-size: 0.78rem;
+  padding: 5px 14px;
+  border-radius: 20px;
+  background: rgba(41, 169, 189, 0.1);
+  color: var(--plh-accent);
+  border: 1px solid rgba(41, 169, 189, 0.15);
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.eco-tag-acc {
+  background: rgba(52, 186, 97, 0.1) !important;
+  color: #34ba61 !important;
+  border-color: rgba(52, 186, 97, 0.15) !important;
+}
+
+/* CTA Link */
+.eco-card-cta {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--plh-accent);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.eco-cta-accounting {
+  color: #34ba61 !important;
+}
+
+@media (hover: hover) {
+  .eco-card-cta:hover {
+    gap: 4px;
+  }
+
+  .eco-card-cta:hover i {
+    transform: translateX(4px);
+  }
+}
+
+.eco-card-cta i {
+  transition: transform 0.3s ease;
+}
+
+/* Glow Effects */
+.eco-card-glow {
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  opacity: 0.4;
+  z-index: 0;
+  pointer-events: none;
+  transition: all 0.5s ease;
+}
+
+.eco-glow-legal {
+  background: linear-gradient(to top, rgba(41, 169, 189, 0.2), transparent);
+}
+
+.eco-glow-accounting {
+  background: linear-gradient(to top, rgba(52, 186, 97, 0.2), transparent);
+}
+
+@media (hover: hover) {
+  .eco-card:hover .eco-card-glow {
+    opacity: 0.7;
+    height: 160px;
+  }
+}
+
+/* =============================================================================
+   10. CLIENT SHOWCASE (INFINITE LOOP CAROUSEL)
+   ============================================================================= */
+.client-carousel-mask {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  /* Foggy edges effect */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.client-carousel-track {
+  display: flex;
+  gap: clamp(20px, 2vw + 10px, 40px);
+  width: max-content;
+  /* Adjust duration based on number of items */
+  animation: scroll-left 40s linear infinite;
+  padding: 20px 0; /* Space for shadow/hover lift */
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Move by 50% because we duplicated the content. 
+       This assumes the two sets are identical. */
+    transform: translateX(-50%);
+  }
+}
+
+.client-logo-item {
+  flex: 0 0 auto;
+  width: clamp(140px, 15vw, 200px); /* Fixed width for consistent spacing */
+  height: clamp(80px, 8vw, 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--plh-radius-lg);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.client-logo-item img {
+  max-height: 48px;
+  max-width: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.55;
+  transition: all 0.4s ease;
+}
+
+/* Hover Effects */
+  /* Pause animation on hover for easier viewing */
+  .client-carousel-track:hover {
+    animation-play-state: paused;
+  }
+
+  .client-logo-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(41, 169, 189, 0.3);
+    box-shadow:
+      0 12px 35px rgba(13, 59, 76, 0.08),
+      0 0 0 1px rgba(41, 169, 189, 0.1);
+    background: linear-gradient(145deg, #ffffff 0%, #f0f7f8 100%);
+  }
+
+  .client-logo-item:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+  }
+
+
+/* Mobile Adjustments */
+@media (max-width: 575px) {
+  .client-logo-item {
+    width: 120px;
+    height: 70px;
+    padding: 15px;
+  }
+
+  .client-logo-item img {
+    max-height: 32px;
+  }
+}
